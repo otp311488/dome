@@ -1,0 +1,30 @@
+name: dome
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  flutter_cube: ^0.1.1
+  model_viewer_plus: ^1.9.3
+  simple_3d: ^16.0.2
+  universal_html: ^2.2.4
+  three_js: ^0.2.2
+  three_js_geometry: ^0.2.0
+  simple_3d_renderer: ^22.0.2
+  vector_math: ^2.1.4  # Downgraded to match flutter_test requirement
+  flutter_colorpicker: ^1.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
